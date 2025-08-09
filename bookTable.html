@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book List</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #fdf6ec; /* Soft paper-like background */
+    }
+    .book-table {
+      max-width: 800px;
+      margin: 40px auto;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .table thead {
+      background-color: #ffedd5; /* warm cream tone */
+    }
+    .table thead th {
+      color: #8b4513;
+      font-size: 1.1rem;
+      text-transform: uppercase;
+    }
+    .book-title {
+      font-weight: 600;
+      color: #4b3832;
+    }
+    .author {
+      color: #6b4f4f;
+      font-style: italic;
+    }
+    .price {
+      font-weight: bold;
+      color: #b91c1c;
+    }
+  </style>
+</head>
+<body>
+    <section>
+        <div>
+            <h1 class="text-center text-primary">Some of the popular books available on our website</h1>
+        </div>
+    </section>
+
+<div class="book-table">
+  <table class="table table-hover align-middle">
+    <thead>
+      <tr>
+        <th>Book</th>
+        <th>Author</th>
+        <th>Price</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="book-title">The Alchemist</td>
+        <td class="author">Paulo Coelho</td>
+        <td class="price">$9.99</td>
+      </tr>
+      <tr>
+        <td class="book-title">Atomic Habits</td>
+        <td class="author">James Clear</td>
+        <td class="price">$12.50</td>
+      </tr>
+      <tr>
+        <td class="book-title">Rich Dad Poor Dad</td>
+        <td class="author">Robert Kiyosaki</td>
+        <td class="price">$8.49</td>
+      </tr>
+      <tr>
+        <td class="book-title">Ikigai</td>
+        <td class="author">Héctor García & Francesc Miralles</td>
+        <td class="price">$10.20</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
