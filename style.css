@@ -13,7 +13,6 @@
 .navbar .nav-link:hover {
   color: gold !important;
 }
-
 /* Hero Section */
 .hero {
   background: url('https://images.unsplash.com/photo-1512820790803-83ca734da794') center/cover no-repeat;
@@ -57,4 +56,37 @@
   justify-content: center;
   align-items: center;
   padding: 10px;
+}
+
+/* Featured Book Banner */
+.featured-book h1 {
+  color: #4e342e;
+}
+.featured-book p {
+  color: #5d4037;
+}
+
+/* Custom navbar background */
+.navbar-custom {
+  background-color: #0d6efd; /* Bootstrap primary blue */
+}
+
+/* Navbar links color */
+.navbar-custom .nav-link {
+  color: #fff; /* white */
+}
+
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link.active {
+  color: #cce5ff; /* lighter blue on hover */
+}
+
+/* Brand color */
+.navbar-custom .navbar-brand {
+  color: #fff;
+}
+
+/* Toggler button color */
+.navbar-custom .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E") !;
 }

@@ -1,15 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Page & Pillow</title>
-  <!-- Local Bootstrap CSS -->
-  <link rel="stylesheet" href="./css/bootstrap.css">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="./css/bootstrap.css" />
+
+  <!-- Bootstrap Icons CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
   <!-- Custom CSS -->
-  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
+
+<!-- Alert container for notifications -->
+<div id="alert-container" class="position-fixed top-0 end-0 p-3" style="z-index: 1055;"></div>
 
 <!-- Navbar -->
 <nav class="navbar navbar-expand-lg navbar-dark">
@@ -19,11 +27,31 @@
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarNav">
-      <ul class="navbar-nav ms-auto">
+      <ul class="navbar-nav ms-auto align-items-center">
         <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
         <li class="nav-item"><a class="nav-link" href="#">Books</a></li>
         <li class="nav-item"><a class="nav-link" href="#">About</a></li>
         <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+
+        <!-- Wishlist Icon -->
+        <li class="nav-item ms-3">
+          <a class="nav-link position-relative" href="#" title="Wishlist">
+            <i class="bi bi-heart fs-5"></i>
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="font-size:0.6rem;">
+              0
+            </span>
+          </a>
+        </li>
+
+        <!-- Cart Icon -->
+        <li class="nav-item ms-3">
+          <a class="nav-link position-relative" href="#" title="Cart">
+            <i class="bi bi-cart fs-5"></i>
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="font-size:0.6rem;">
+              0
+            </span>
+          </a>
+        </li>
       </ul>
     </div>
   </div>
@@ -35,19 +63,35 @@
   <p>Find your next great read today</p>
 </section>
 
+<!-- Featured Book / Sale Banner (Moved up for better visibility) -->
+<section class="featured-book py-5">
+  <div class="container text-center">
+    <div class="p-5 rounded-3 shadow-lg" style="background-color: #fff8e1;">
+      <h1 class="display-5 fw-bold">✨ Featured Book: "The Art of Focus"</h1>
+      <p class="lead mt-3">
+        Master your mind, boost productivity, and unlock your creative potential.
+      </p>
+      <a href="#" class="btn btn-warning btn-lg mt-3">Grab Now – 30% Off!</a>
+    </div>
+  </div>
+</section>
+
 <!-- Book Categories Section -->
 <section class="py-5" style="background-color: #f9f7f1;">
   <div class="container">
     <h2 class="text-center mb-5">Book Categories</h2>
     <div class="row text-center">
 
+      <!-- Fiction category is clickable now -->
       <div class="col-lg-3 col-md-6 mb-4">
-        <div class="category-box" style="background-image: url('./fiction.jpg');">
-          <div class="overlay">
-            <h5>Fiction</h5>
-            <p>Captivating stories & novels.</p>
+        <a href="fiction.html" style="text-decoration: none;">
+          <div class="category-box" style="background-image: url('./fiction.jpg'); cursor: pointer;">
+            <div class="overlay">
+              <h5>Fiction</h5>
+              <p>Captivating stories & novels.</p>
+            </div>
           </div>
-        </div>
+        </a>
       </div>
 
       <div class="col-lg-3 col-md-6 mb-4">
@@ -89,7 +133,7 @@
       <!-- Book 1 -->
       <div class="col-md-3">
         <div class="card h-100">
-          <img src="./newArrivalsImages/mindfulpath.jpg" class="card-img-top" alt="Book 1">
+          <img src="./newArrivalsImages/mindfulpath.jpg" class="card-img-top" alt="Book 1" />
           <div class="card-body">
             <h5 class="card-title">The Mindful Path</h5>
             <p class="card-text">Discover mindfulness techniques to bring peace and balance to daily life.</p>
@@ -100,7 +144,7 @@
       <!-- Book 2 -->
       <div class="col-md-3">
         <div class="card h-100">
-          <img src="./newArrivalsImages/Dreambig.jpg" class="card-img-top" alt="Book 2">
+          <img src="./newArrivalsImages/Dreambig.jpg" class="card-img-top" alt="Book 2" />
           <div class="card-body">
             <h5 class="card-title">Dream Big</h5>
             <p class="card-text">An inspiring guide to unlocking your hidden potential and achieving goals.</p>
@@ -111,7 +155,7 @@
       <!-- Book 3 -->
       <div class="col-md-3">
         <div class="card h-100">
-          <img src="./newArrivalsImages/wavesOfwisdom.jpg" class="card-img-top" alt="Book 3">
+          <img src="./newArrivalsImages/wavesOfwisdom.jpg" class="card-img-top" alt="Book 3" />
           <div class="card-body">
             <h5 class="card-title">Waves of Wisdom</h5>
             <p class="card-text">A collection of short stories that inspire and heal the soul.</p>
@@ -122,7 +166,7 @@
       <!-- Book 4 -->
       <div class="col-md-3">
         <div class="card h-100">
-          <img src="./newArrivalsImages/mindOverMatter.webp" class="card-img-top" alt="Book 4">
+          <img src="./newArrivalsImages/mindOverMatter.webp" class="card-img-top" alt="Book 4" />
           <div class="card-body">
             <h5 class="card-title">Mind Over Matter</h5>
             <p class="card-text">Learn how to control thoughts, focus energy, and transform your life.</p>
@@ -142,7 +186,7 @@
       <!-- Book 1 -->
       <div class="col-md-3">
         <div class="card h-100">
-          <img src="./bestSellers/Atomic-Habits.jpeg" class="card-img-top" alt="Book 1">
+          <img src="./bestSellers/Atomic-Habits.jpeg" class="card-img-top" alt="Book 1" />
           <div class="card-body">
             <h5 class="card-title">Atomic Habits</h5>
             <p class="card-text">A proven system to break bad habits and build good ones that last.</p>
@@ -153,7 +197,7 @@
       <!-- Book 2 -->
       <div class="col-md-3">
         <div class="card h-100">
-          <img src="./bestSellers/theAlchemist.jpg" class="card-img-top" alt="Book 2">
+          <img src="./bestSellers/theAlchemist.jpg" class="card-img-top" alt="Book 2" />
           <div class="card-body">
             <h5 class="card-title">The Alchemist</h5>
             <p class="card-text">Follow Santiago’s magical journey in search of his personal legend.</p>
@@ -164,7 +208,7 @@
       <!-- Book 3 -->
       <div class="col-md-3">
         <div class="card h-100">
-          <img src="./bestSellers/powerOfNow.jpg" class="card-img-top" alt="Book 3">
+          <img src="./bestSellers/powerOfNow.jpg" class="card-img-top" alt="Book 3" />
           <div class="card-body">
             <h5 class="card-title">The Power of Now</h5>
             <p class="card-text">Discover the transformative power of living in the present moment.</p>
@@ -175,7 +219,7 @@
       <!-- Book 4 -->
       <div class="col-md-3">
         <div class="card h-100">
-          <img src="./bestSellers/RichDadPoordad.jpg" class="card-img-top" alt="Book 4">
+          <img src="./bestSellers/RichDadPoordad.jpg" class="card-img-top" alt="Book 4" />
           <div class="card-body">
             <h5 class="card-title">Rich Dad Poor Dad</h5>
             <p class="card-text">Learn wealth-building secrets from a unique perspective on money.</p>
@@ -187,8 +231,32 @@
   </div>
 </section>
 
-
-<!-- Local Bootstrap JS -->
+<!-- Bootstrap JS -->
 <script src="./js/bootstrap.js"></script>
+
+<!-- Alert Script -->
+<script>
+  function showAlert(message, type = 'success', duration = 3000) {
+    const alertContainer = document.getElementById('alert-container');
+    const alertId = 'alert-' + Date.now();
+
+    const alertDiv = document.createElement('div');
+    alertDiv.id = alertId;
+    alertDiv.className = `alert alert-${type} alert-dismissible fade show`;
+    alertDiv.role = 'alert';
+    alertDiv.innerHTML = `
+      ${message}
+      <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    `;
+
+    alertContainer.appendChild(alertDiv);
+
+    setTimeout(() => {
+      const alertElement = bootstrap.Alert.getOrCreateInstance(alertDiv);
+      alertElement.close();
+    }, duration);
+  }
+</script>
+
 </body>
 </html>
